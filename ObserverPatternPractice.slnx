@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ObserverPatternExamples.Tests/ObserverPatternExamples.Tests.csproj" />
+  <Project Path="ObserverPatternExamples/ObserverPatternExamples.csproj" />
+  <Project Path="ObserverPatternPlayground/ObserverPatternPlayground.csproj" />
+</Solution>

@@ -1,0 +1,11 @@
+C:\Learn C#\4. Practice Prompts\Lecture 154 - Observer Pattern\ObserverPatternExamples\bin\Debug\net10.0\ObserverPatternExamples.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 154 - Observer Pattern\ObserverPatternExamples\bin\Debug\net10.0\ObserverPatternExamples.dll
+C:\Learn C#\4. Practice Prompts\Lecture 154 - Observer Pattern\ObserverPatternExamples\bin\Debug\net10.0\ObserverPatternExamples.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 154 - Observer Pattern\ObserverPatternExamples\obj\Debug\net10.0\ObserverPatternExamples.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 154 - Observer Pattern\ObserverPatternExamples\obj\Debug\net10.0\ObserverPatternExamples.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 154 - Observer Pattern\ObserverPatternExamples\obj\Debug\net10.0\ObserverPatternExamples.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 154 - Observer Pattern\ObserverPatternExamples\obj\Debug\net10.0\ObserverPatternExamples.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 154 - Observer Pattern\ObserverPatternExamples\obj\Debug\net10.0\ObserverPatternExamples.dll
+C:\Learn C#\4. Practice Prompts\Lecture 154 - Observer Pattern\ObserverPatternExamples\obj\Debug\net10.0\refint\ObserverPatternExamples.dll
+C:\Learn C#\4. Practice Prompts\Lecture 154 - Observer Pattern\ObserverPatternExamples\obj\Debug\net10.0\ObserverPatternExamples.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 154 - Observer Pattern\ObserverPatternExamples\obj\Debug\net10.0\ref\ObserverPatternExamples.dll
